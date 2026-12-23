@@ -2,7 +2,7 @@
 
 AI와 자동화로 반복을 줄이고 생산성을 높이는 Android 개발자입니다.
 
-Kotlin Multiplatform으로 앱 3개를 Google Play와 App Store에 출시했고, 지금은 이미지 편집 앱 ICEC를 운영하고 있습니다.
+Kotlin Multiplatform으로 앱 3개를 Google Play와 App Store에 출시했고 지금은 이미지 편집 앱 ICEC를 운영하고 있습니다.
 
 [이력서](https://ham2174.github.io/resume) · [포트폴리오](https://ham2174.github.io/portfolio) · [블로그](https://velog.io/@ham2174)
 
